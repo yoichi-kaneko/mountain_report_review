@@ -1,5 +1,5 @@
 ---
-title: 【Mt.GUNMA】西松井田駅から相馬岳へ　2度にして表妙義の最高峰へ
+title: 【Mt.GUNMA】西松井田駅から相馬岳へ　2度目にして表妙義の最高峰へ
 published_at: 2026-10-25
 created_at: 2026-12-02
 source_url: https://yamap.com/activities/52215403
